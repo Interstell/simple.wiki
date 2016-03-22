@@ -7,7 +7,8 @@ _**BEFORE YOU START**_: path to compiled program must **NOT** contain spaces(!) 
 **1b.** If not, [download](http://opencv.org/) OpenCV 3.1 from official web-site and follow **[THIS](http://dogfeatherdesign.com/opencv-3-0-microsoft-visual-studio-2015-cmake-and-c/)** instruction (it includes compiling lib with _CMake_)
 
 **2.** Now you have to tell the C/C++ compiler where the header files are, and you have to tell the Linker system where the compiled library files are located.
-**2.1.For MSVC: **
+
+**For MSVC:**
 * In Solution Explorer, right click on the project title, open up Properties.
 * On the Configuration Properties, C/C++, General settings for Additional Include Directories, enter path to ..\OpenCV\include
 * On the Configuration Properties, Linker, General settings for Additional Library Directories, enter ..\OpenCV\lib
