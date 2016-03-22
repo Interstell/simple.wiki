@@ -1,5 +1,7 @@
 # How to compile Smart Candle v1.0
 
+_**BEFORE YOU START**_: path to compiled program must **NOT** contain spaces(!) or cyrillic symbols. We'll try to repait it :).
+
 **1a.** If you have MSVC 2013 x86: [download](http://rghost.ru/8jSLg7tRJ) OpenCV pre-compiled library
 
 **1b.** If not, [download](http://opencv.org/) OpenCV 3.1 from official web-site and follow **[THIS](http://dogfeatherdesign.com/opencv-3-0-microsoft-visual-studio-2015-cmake-and-c/)** instruction (it includes compiling lib with _CMake_)
