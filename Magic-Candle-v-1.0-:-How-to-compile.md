@@ -13,7 +13,7 @@ _**BEFORE YOU START**_: path to compiled program must **NOT** contain spaces(!) 
 * On the Configuration Properties, Linker, General settings for Additional Library Directories, enter ..\OpenCV\lib
 * On the Configuration Properties, Linker, Input, Additional Dependencies, add the following libraries:
 
-**2.1. **FOR **DEBUG** MODE:
+**2.1.** FOR **DEBUG** MODE:
   * opencv_calib3d310d.lib
   * opencv_core310d.lib
   * opencv_features2d310d.lib
